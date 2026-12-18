@@ -10,6 +10,10 @@ https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
 no production measurement. The numbers below come from the simulation in
 this repo and describe only that simulation.
 
+Built by Ashwitha Bathini. Collaborator: Shajahan Mohammed — engineering
+review and validation (code and architecture review, tests and
+reproducibility checks).
+
 ## The problem in the original post
 
 Ads ranking models can only use as much user history as they can afford to
